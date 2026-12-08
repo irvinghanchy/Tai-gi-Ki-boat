@@ -10,4 +10,3 @@
    - **Source** 選擇 `Deploy from a branch`
    - **Branch** 選擇 `main`（或 `master`）與 `/ (root)`，點擊 **Save**。
 4. 等待約 1 分鐘，即可透過 `https://<你的帳號>.github.io/<儲存庫名稱>/` 在手機上開啟。
-# Tai-gi-Ki-boat

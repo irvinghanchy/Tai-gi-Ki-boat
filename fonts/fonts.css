@@ -1,0 +1,20 @@
+/* Taigi GenSekiG POJ (字咍源石黑體 白話字) - Script Subset with Full IVS Support */
+@font-face {
+  font-family: "TaigiGenSekiG-POJ";
+  src:
+    url("./TaigiGenSekiG-POJ-R.woff2") format("woff2"),
+    url("./TaigiGenSekiG-POJ-R.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TaigiGenSekiG-POJ";
+  src:
+    url("./TaigiGenSekiG-POJ-B.woff2") format("woff2"),
+    url("./TaigiGenSekiG-POJ-B.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
