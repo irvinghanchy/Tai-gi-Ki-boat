@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="nan-Hant">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -89,6 +90,7 @@
       background: transparent;
       z-index: 100;
     }
+
     .progress-bar {
       height: 100%;
       width: 0%;
@@ -155,9 +157,11 @@
       justify-content: center;
       transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
     }
+
     .icon-btn:active {
       transform: scale(0.94);
     }
+
     .icon-btn.active {
       background: var(--accent);
       color: #FFFFFF;
@@ -173,6 +177,7 @@
       margin-top: 8px;
       padding-bottom: 2px;
     }
+
     .filter-strip::-webkit-scrollbar {
       display: none;
     }
@@ -190,6 +195,7 @@
       cursor: pointer;
       transition: all 0.15s ease;
     }
+
     .pill.active {
       background: var(--text);
       color: var(--bg);
@@ -209,6 +215,7 @@
       gap: 10px;
       margin: 10px 2px 14px;
     }
+
     .section-header.interview {
       margin-top: 28px;
       margin-bottom: 16px;
@@ -216,6 +223,7 @@
       align-items: stretch;
       gap: 6px;
     }
+
     .section-kicker {
       font-size: 12px;
       font-weight: 700;
@@ -223,6 +231,7 @@
       letter-spacing: 0.08em;
       color: var(--text-muted);
     }
+
     .section-line {
       flex: 1;
       height: 1px;
@@ -237,6 +246,7 @@
       box-shadow: var(--shadow);
       text-align: center;
     }
+
     .hero-title {
       margin: 0;
       font-family: var(--taigi-font);
@@ -264,15 +274,30 @@
       cursor: pointer;
     }
 
-    .card.role-narrator { border-left-color: var(--c-narrator); }
-    .card.role-mosei { border-left-color: var(--c-mosei); }
-    .card.role-host-a { border-left-color: var(--c-host-a); }
-    .card.role-host-b { border-left-color: var(--c-host-b); }
-    .card.role-host-both { border-left-color: var(--c-host-both); }
+    .card.role-narrator {
+      border-left-color: var(--c-narrator);
+    }
+
+    .card.role-mosei {
+      border-left-color: var(--c-mosei);
+    }
+
+    .card.role-host-a {
+      border-left-color: var(--c-host-a);
+    }
+
+    .card.role-host-b {
+      border-left-color: var(--c-host-b);
+    }
+
+    .card.role-host-both {
+      border-left-color: var(--c-host-both);
+    }
 
     .card.dimmed {
       opacity: 0.28;
     }
+
     .card.dimmed:hover,
     .card.dimmed.focused {
       opacity: 0.72;
@@ -298,17 +323,38 @@
       font-weight: 700;
       line-height: 1.6;
     }
+
     .badge.taigi-inline {
       font-family: var(--taigi-font);
       font-size: 15px;
       line-height: 1.85;
       padding: 1px 10px;
     }
-    .badge-narrator { color: var(--c-narrator); background: var(--c-narrator-bg); }
-    .badge-mosei { color: var(--c-mosei); background: var(--c-mosei-bg); }
-    .badge-host-a { color: var(--c-host-a); background: var(--c-host-a-bg); }
-    .badge-host-b { color: var(--c-host-b); background: var(--c-host-b-bg); }
-    .badge-host-both { color: var(--c-host-both); background: var(--c-host-both-bg); }
+
+    .badge-narrator {
+      color: var(--c-narrator);
+      background: var(--c-narrator-bg);
+    }
+
+    .badge-mosei {
+      color: var(--c-mosei);
+      background: var(--c-mosei-bg);
+    }
+
+    .badge-host-a {
+      color: var(--c-host-a);
+      background: var(--c-host-a-bg);
+    }
+
+    .badge-host-b {
+      color: var(--c-host-b);
+      background: var(--c-host-b-bg);
+    }
+
+    .badge-host-both {
+      color: var(--c-host-both);
+      background: var(--c-host-both-bg);
+    }
 
     .turn-num {
       font-size: 11.5px;
@@ -328,7 +374,8 @@
       overflow-wrap: anywhere;
       color: var(--text);
     }
-    .script-text + .script-text {
+
+    .script-text+.script-text {
       margin-top: 12px;
       padding-top: 10px;
       border-top: 1px dashed var(--border);
@@ -352,6 +399,7 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
       z-index: 60;
     }
+
     .nav-link {
       text-decoration: none;
       color: var(--text);
@@ -362,6 +410,7 @@
       white-space: nowrap;
       transition: background 0.15s ease;
     }
+
     .nav-link:active {
       background: var(--surface-subtle);
     }
@@ -375,6 +424,7 @@
     }
   </style>
 </head>
+
 <body>
   <div class="progress-track" aria-hidden="true">
     <div class="progress-bar" id="progressBar"></div>
@@ -409,42 +459,43 @@
         <span class="section-line"></span>
       </div>
       <div class="stack">
-      <article class="card role-narrator" data-role="narrator" data-step="n1">
-        <div class="card-meta">
-          <span class="badge badge-narrator">旁白 · 1</span>
-        </div>
-        <p class="script-text">Chit-ê 風和日麗的早起，林󠇡茂生 khiâ--tio̍h 腳踏車，咧準備趕去上課󠇡。因為看起來就欲遲到󠇢矣，伊心內真緊張，這段路接連闖過好幾个紅燈。</p>
-      </article>
-      <article class="card role-narrator" data-role="narrator" data-step="n2">
-        <div class="card-meta">
-          <span class="badge badge-narrator">旁白 · 2</span>
-        </div>
-        <p class="script-text">M̄-koh，就佇一個無注意的時陣，伊突然緊煞車，規个人連同腳踏車猛然撞著路邊的大樹。「砰！」一聲，伊隨倒佇塗跤。</p>
-      </article>
-      <article class="card role-narrator" data-role="narrator" data-step="n3">
-        <div class="card-meta">
-          <span class="badge badge-narrator">旁白 · 3</span>
-        </div>
-        <p class="script-text">經過一陣天旋地轉了後，林󠇡茂生慢慢仔徛起來，煞發現家󠇡己身軀佇一個對來無看過的奇怪空󠇡間󠇡。四箍圍有好幾盞刺目光󠇡的大燈直直照󠇡射伊，身軀邊閣徛幾个手提奇怪棍仔的人，彼寡物件時常發出真大聲的聲音。</p>
-      </article>
-      <article class="card role-narrator" data-role="narrator" data-step="n4">
-        <div class="card-meta">
-          <span class="badge badge-narrator">旁白 · 4</span>
-        </div>
-        <p class="script-text">正󠇡當󠇢伊猶袂清楚狀󠇡況的時陣，耳空突然予人塞入一個奇怪的裝置，內底不斷󠇡傳來「ta̍h ta̍h ta̍h」的聲音。</p>
-      </article>
-      <article class="card role-narrator" data-role="narrator" data-step="n5">
-        <div class="card-meta">
-          <span class="badge badge-narrator">旁白 · 5</span>
-        </div>
-        <p class="script-text">接落來，伊的身軀開󠇡始無法度控制，隨著節󠇢奏亂亂振動󠇡，喙嘛不由自主發出一󠇡連串陌生的聲音。</p>
-      </article>
-      <article class="card role-narrator" data-role="narrator" data-step="n6">
-        <div class="card-meta">
-          <span class="badge badge-narrator">旁白 · 6</span>
-        </div>
-        <p class="script-text">伊完全毋知影家󠇡己到󠇡底來到啥物󠇡所在，嘛毋知影接落來閣會發生啥物󠇡代誌。</p>
-      </article>
+        <article class="card role-narrator" data-role="narrator" data-step="n1">
+          <div class="card-meta">
+            <span class="badge badge-narrator">旁白 · 1</span>
+          </div>
+          <p class="script-text">Chit-ê 風和日麗的早起，林󠇡茂生 khiâ--tio̍h 腳踏車，咧準備趕去上課󠇡。因為看起來就欲遲到󠇢矣，伊心內真緊張，這段路接連闖過好幾个紅燈。</p>
+        </article>
+        <article class="card role-narrator" data-role="narrator" data-step="n2">
+          <div class="card-meta">
+            <span class="badge badge-narrator">旁白 · 2</span>
+          </div>
+          <p class="script-text">M̄-koh，就佇一個無注意的時陣，伊突然緊煞車，規个人連同腳踏車猛然撞著路邊的大樹。「砰！」一聲，伊隨倒佇塗跤。</p>
+        </article>
+        <article class="card role-narrator" data-role="narrator" data-step="n3">
+          <div class="card-meta">
+            <span class="badge badge-narrator">旁白 · 3</span>
+          </div>
+          <p class="script-text">
+            經過一陣天旋地轉了後，林󠇡茂生慢慢仔徛起來，煞發現家󠇡己身軀佇一個對來無看過的奇怪空󠇡間󠇡。四箍圍有好幾盞刺目光󠇡的大燈直直照󠇡射伊，身軀邊閣徛幾个手提奇怪棍仔的人，彼寡物件時常發出真大聲的聲音。</p>
+        </article>
+        <article class="card role-narrator" data-role="narrator" data-step="n4">
+          <div class="card-meta">
+            <span class="badge badge-narrator">旁白 · 4</span>
+          </div>
+          <p class="script-text">正󠇡當󠇢伊猶袂清楚狀󠇡況的時陣，耳空突然予人塞入一個奇怪的裝置，內底不斷󠇡傳來「ta̍h ta̍h ta̍h」的聲音。</p>
+        </article>
+        <article class="card role-narrator" data-role="narrator" data-step="n5">
+          <div class="card-meta">
+            <span class="badge badge-narrator">旁白 · 5</span>
+          </div>
+          <p class="script-text">接落來，伊的身軀開󠇡始無法度控制，隨著節󠇢奏亂亂振動󠇡，喙嘛不由自主發出一󠇡連串陌生的聲音。</p>
+        </article>
+        <article class="card role-narrator" data-role="narrator" data-step="n6">
+          <div class="card-meta">
+            <span class="badge badge-narrator">旁白 · 6</span>
+          </div>
+          <p class="script-text">伊完全毋知影家󠇡己到󠇡底來到啥物󠇡所在，嘛毋知影接落來閣會發生啥物󠇡代誌。</p>
+        </article>
       </div>
     </section>
 
@@ -459,110 +510,116 @@
         </div>
       </div>
       <div class="stack">
-      <article class="card role-host-both" data-role="host-both host-a host-b" data-step="t1">
-        <div class="card-meta">
-          <span class="badge badge-host-both taigi-inline">主持人（一起）</span>
-          <span class="turn-num">#01</span>
-        </div>
-        <p class="script-text">歡󠇡迎󠇡轉來今󠇡仔日的音樂󠇡打歌舞台！今󠇡仔日咱真榮幸邀請著目󠇡前󠇡全世界󠇡上受歡󠇡迎󠇡、上紅的頂流巨星——LIN MOSEI林󠇡茂生！！！掌聲歡󠇡迎󠇡！！！</p>
-      </article>
-      <article class="card role-mosei" data-role="mosei" data-step="t2">
-        <div class="card-meta">
-          <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
-          <span class="turn-num">#02</span>
-        </div>
-        <p class="script-text">Hello！逐家好！我是LIN MOSEI！真歡喜今󠇡仔日會當來到遮，佮逐家見󠇡面！</p>
-      </article>
-      <article class="card role-host-a" data-role="host-a" data-step="t3">
-        <div class="card-meta">
-          <span class="badge badge-host-a taigi-inline">主持人 A</span>
-          <span class="turn-num">#03</span>
-        </div>
-        <p class="script-text">咱首先󠇡想欲了解，LIN MOSEI，你到󠇡底是按怎對一个默默無名的人，一路行到今󠇡仔日，成󠇡做全世界󠇡炙手可熱的頂流巨星？會使佮咱分享󠇡你的出道故事無？</p>
-      </article>
-      <article class="card role-host-b" data-role="host-b" data-step="t4">
-        <div class="card-meta">
-          <span class="badge badge-host-b taigi-inline">主持人 B</span>
-          <span class="turn-num">#04</span>
-        </div>
-        <p class="script-text">對啊！聽講你的過去其實無親像大󠇢家想的遐󠇡爾󠇡仔光鮮亮麗，甚至有一段真艱苦的經歷，敢會使佮咱分享󠇡？</p>
-      </article>
-      <article class="card role-mosei" data-role="mosei" data-step="t5">
-        <div class="card-meta">
-          <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
-          <span class="turn-num">#05</span>
-        </div>
-        <p class="script-text">其實，我的故事無親像大󠇢家想的遐󠇡爾󠇡仔光鮮亮麗。</p>
-        <p class="script-text">我細漢的時陣，親像是予人關佇一个烏暗的地下󠇡室內底，無舞台、無掌聲，甚至無人知影我的名字。</p>
-        <p class="script-text">毋過󠇢，我一󠇡直相󠇡信，知識就是改變命運的力量。</p>
-        <p class="script-text">所以，我開󠇡始不斷󠇡讀冊、學習，努力研究臺灣的歷史、文化佮文學。</p>
-        <p class="script-text">我曾經去日本讀冊，後來閣前󠇡往美國哥倫比亞大󠇡學深造，研究日本殖民統治時期臺灣的教育󠇡問󠇡題，最後成󠇡做臺灣第一󠇡位取得哲學博士學位的人。</p>
-        <p class="script-text">轉來臺灣了後，我嘛無停止過家󠇡己的腳步。我參與臺灣文化協會󠇡，透過演講󠇡佮講󠇡習會，鼓勵臺灣人接觸󠇡新的知識佮思想󠇡，希望予更多人有󠇡機會󠇡了解世界󠇡。</p>
-        <p class="script-text">除此以外，我嘛創作臺語白話字劇本，予臺灣的語言佮文學會󠇡當予閣較濟人看見󠇡。</p>
-        <p class="script-text">戰後，我擔󠇢任臺灣大󠇡學文學院代理院長󠇡，閣創辦《民報》，希望透過文字傳達理念、關心社會󠇡，予臺灣人󠇡民有表達家󠇡己聲音的機會󠇡。</p>
-        <p class="script-text">這條路行起來誠歹行，毋過󠇢我一󠇡直相󠇡信，只要無放󠇡棄學習、無放󠇡棄追求真理，就一󠇡定󠇡有󠇡機會󠇡突破困境！</p>
-      </article>
-      <article class="card role-host-a" data-role="host-a" data-step="t6">
-        <div class="card-meta">
-          <span class="badge badge-host-a taigi-inline">主持人 A</span>
-          <span class="turn-num">#06</span>
-        </div>
-        <p class="script-text">天啊！這真正是太勵志矣！原來你毋但󠇡是一位歌手，閣是一位對臺灣文化有真濟貢獻的知識推廣者！</p>
-      </article>
-      <article class="card role-host-b" data-role="host-b" data-step="t7">
-        <div class="card-meta">
-          <span class="badge badge-host-b taigi-inline">主持人 B</span>
-          <span class="turn-num">#07</span>
-        </div>
-        <p class="script-text">聽完你的故事，góa真感動！對一个受著限制、無人看見󠇡的普通󠇡人，到後來透過知識佮學習改變家󠇡己，這中間󠇡你一󠇡定󠇡經歷真濟無為人知的辛苦。</p>
-        <p class="script-text">M̄-koh，góa猶󠇡原有󠇡聽講，你這擺回歸帶來的新歌，嘛kah你過去的經歷有真大的關係！</p>
-      </article>
-      <article class="card role-host-a" data-role="host-a" data-step="t8">
-        <div class="card-meta">
-          <span class="badge badge-host-a taigi-inline">主持人 A</span>
-          <span class="turn-num">#08</span>
-        </div>
-        <p class="script-text">Bô chhò！Án-ne，想欲問上尾這个問󠇡題，LIN MOSEI，這首新歌的創作理念到󠇡底是啥物󠇡？</p>
-      </article>
-      <article class="card role-mosei" data-role="mosei" data-step="t9">
-        <div class="card-meta">
-          <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
-          <span class="turn-num">#09</span>
-        </div>
-        <p class="script-text">當󠇢然會使！</p>
-        <p class="script-text">這首歌其實是咧描󠇡述我一路以來努力學習臺灣文學、探索臺灣歷史的過程。</p>
-        <p class="script-text">對一開󠇡始囥佇烏暗的地下󠇡室，到後來透過不斷󠇡的讀冊、研究佮思考，逐漸揣著家󠇡己的方向，最後終於破繭出來，徛佇屬於家󠇡己的舞台。</p>
-        <p class="script-text">Góa ǹg-bāng透過這首歌kā大󠇢家講，毋通因為家󠇡己佇烏暗中，就想講永遠󠇡袂當看著光明的日子。</p>
-        <p class="script-text">逐家攏有家󠇡己的舞台，知識、文化佮勇氣，就是予咱會使破繭出來的力量！</p>
-      </article>
-      <article class="card role-host-b" data-role="host-b" data-step="t10">
-        <div class="card-meta">
-          <span class="badge badge-host-b taigi-inline">主持人 B</span>
-          <span class="turn-num">#10</span>
-        </div>
-        <p class="script-text">真予人感動！這毋但󠇡是一首歌，閣是一段關係夢想、知識佮家󠇡己突破的故事！</p>
-      </article>
-      <article class="card role-host-a" data-role="host-a" data-step="t11">
-        <div class="card-meta">
-          <span class="badge badge-host-a taigi-inline">主持人 A</span>
-          <span class="turn-num">#11</span>
-        </div>
-        <p class="script-text">今󠇡仔日真多謝LIN MOSEI參加󠇡咱的專訪，嘛予咱閣較了解佇舞台後壁，這位有真濟故事的巨星！</p>
-      </article>
-      <article class="card role-host-both" data-role="host-both host-a host-b" data-step="t12">
-        <div class="card-meta">
-          <span class="badge badge-host-both taigi-inline">主持人 A、B</span>
-          <span class="turn-num">#12</span>
-        </div>
-        <p class="script-text">上尾，予咱閣一擺用上熱烈的掌聲，歡󠇡迎󠇡世界󠇡頂流巨星——LIN MOSEI！多謝大󠇢家！</p>
-      </article>
-      <article class="card role-mosei" data-role="mosei" data-step="t13">
-        <div class="card-meta">
-          <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
-          <span class="turn-num">#13</span>
-        </div>
-        <p class="script-text">Thank you！多謝大󠇢家！Ǹg-bāng大󠇢家攏會當揣著屬於家󠇡己的舞台！I love you！</p>
-      </article>
+        <article class="card role-host-both" data-role="host-both host-a host-b" data-step="t1">
+          <div class="card-meta">
+            <span class="badge badge-host-both taigi-inline">主持人（一起）</span>
+            <span class="turn-num">#01</span>
+          </div>
+          <p class="script-text">歡󠇡迎󠇡轉來今󠇡仔載ê音樂󠇡打歌舞台！今󠇡仔載lán chin 榮幸chhiáⁿ--tio̍h
+            chit-má全世界󠇡siōng受歡󠇡迎󠇡、siōng紅ê頂流巨星——LIN MOSEI林󠇡茂生！！！炮仔聲kā chhui--lo̍h-khì！！！</p>
+        </article>
+        <article class="card role-mosei" data-role="mosei" data-step="t2">
+          <div class="card-meta">
+            <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
+            <span class="turn-num">#02</span>
+          </div>
+          <p class="script-text">Hello！逐家好！我是LIN MOSEI！真歡喜今󠇡仔日會當來到遮，佮逐家見󠇡面！</p>
+        </article>
+        <article class="card role-host-a" data-role="host-a" data-step="t3">
+          <div class="card-meta">
+            <span class="badge badge-host-a taigi-inline">主持人 A</span>
+            <span class="turn-num">#03</span>
+          </div>
+          <p class="script-text">代先，lán chin想欲知影，LIN MOSEI，lí到󠇡底是án-chóaⁿ ùi chi̍t
+            ê無人知影ê無名小卒，一路拚到今󠇡仔載，變做全世界󠇡紅kah半邊天ê超級巨星？Kám ē-sái講hō͘ lán逐家聽看覓，lí sī án-chóaⁿ出道--ê？</p>
+        </article>
+        <article class="card role-host-b" data-role="host-b" data-step="t4">
+          <div class="card-meta">
+            <span class="badge badge-host-b taigi-inline">主持人 B</span>
+            <span class="turn-num">#04</span>
+          </div>
+          <p class="script-text">對啊！聽講你的過去其實無親像大󠇢家想的遐󠇡爾󠇡仔光鮮亮麗，甚至有一段真艱苦的經歷，敢會使佮咱分享󠇡？</p>
+        </article>
+        <article class="card role-mosei" data-role="mosei" data-step="t5">
+          <div class="card-meta">
+            <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
+            <span class="turn-num">#05</span>
+          </div>
+          <p class="script-text">其實，我的故事無親像大󠇢家想的遐󠇡爾󠇡仔光鮮亮麗。</p>
+          <p class="script-text">我細漢的時陣，親像是予人關佇一个烏暗的地下󠇡室內底，無舞台、無掌聲，甚至無人知影我的名字。</p>
+          <p class="script-text">毋過󠇢，我一󠇡直相󠇡信，知識就是改變命運的力量。</p>
+          <p class="script-text">所以，我開󠇡始不斷󠇡讀冊、學習，努力研究臺灣的歷史、文化佮文學。</p>
+          <p class="script-text">我曾經去日本讀冊，後來閣前󠇡往美國哥倫比亞大󠇡學深造，研究日本殖民統治時期臺灣的教育󠇡問󠇡題，最後成󠇡做臺灣第一󠇡位取得哲學博士學位的人。</p>
+          <p class="script-text">轉來臺灣了後，我嘛無停止過家󠇡己的腳步。我參與臺灣文化協會󠇡，透過演講󠇡佮講󠇡習會，鼓勵臺灣人接觸󠇡新的知識佮思想󠇡，希望予更多人有󠇡機會󠇡了解世界󠇡。
+          </p>
+          <p class="script-text">除此以外，我嘛創作臺語白話字劇本，予臺灣的語言佮文學會󠇡當予閣較濟人看見󠇡。</p>
+          <p class="script-text">戰後，我擔󠇢任臺灣大󠇡學文學院代理院長󠇡，閣創辦《民報》，希望透過文字傳達理念、關心社會󠇡，予臺灣人󠇡民有表達家󠇡己聲音的機會󠇡。</p>
+          <p class="script-text">這條路行起來誠歹行，毋過󠇢我一󠇡直相󠇡信，只要無放󠇡棄學習、無放󠇡棄追求真理，就一󠇡定󠇡有󠇡機會󠇡突破困境！</p>
+        </article>
+        <article class="card role-host-a" data-role="host-a" data-step="t6">
+          <div class="card-meta">
+            <span class="badge badge-host-a taigi-inline">主持人 A</span>
+            <span class="turn-num">#06</span>
+          </div>
+          <p class="script-text">Ài-iō-oeh！Che真正有夠勵志--ê！原來lí m̄-nā sī chi̍t ūi歌手，koh sī chi̍t
+            ūi替臺灣文化拍拚、kā知識推廣--chhut-khì ê文化推手！來，現場ê噗仔聲kā鼓勵--chi̍t-ē！</p>
+        </article>
+        <article class="card role-host-b" data-role="host-b" data-step="t7">
+          <div class="card-meta">
+            <span class="badge badge-host-b taigi-inline">主持人 B</span>
+            <span class="turn-num">#07</span>
+          </div>
+          <p class="script-text">聽完你的故事，góa真感動！對一个受著限制、無人看見󠇡的普通󠇡人，到後來透過知識佮學習改變家󠇡己，這中間󠇡你一󠇡定󠇡經歷真濟無為人知的辛苦。</p>
+          <p class="script-text">M̄-koh，góa猶󠇡原有󠇡聽講，你這擺回歸帶來的新歌，嘛kah你過去的經歷有真大的關係！</p>
+        </article>
+        <article class="card role-host-a" data-role="host-a" data-step="t8">
+          <div class="card-meta">
+            <span class="badge badge-host-a taigi-inline">主持人 A</span>
+            <span class="turn-num">#08</span>
+          </div>
+          <p class="script-text">Tio̍h--lah！Án-ne，lán lâi mn̄g上尾chi̍t題，LIN MOSEI，lí當󠇢初sī
+            án-chóaⁿ想欲寫chit首歌--ê？背後ê創作理念到󠇡底是siáⁿ-mih？</p>
+        </article>
+        <article class="card role-mosei" data-role="mosei" data-step="t9">
+          <div class="card-meta">
+            <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
+            <span class="turn-num">#09</span>
+          </div>
+          <p class="script-text">當󠇢然會使！</p>
+          <p class="script-text">這首歌其實是咧描󠇡述我一路以來努力學習臺灣文學、探索臺灣歷史的過程。</p>
+          <p class="script-text">對一開󠇡始囥佇烏暗的地下󠇡室，到後來透過不斷󠇡的讀冊、研究佮思考，逐漸揣著家󠇡己的方向，最後終於破繭出來，徛佇屬於家󠇡己的舞台。</p>
+          <p class="script-text">Góa ǹg-bāng透過這首歌kā大󠇢家講，毋通因為家󠇡己佇烏暗中，就想講永遠󠇡袂當看著光明的日子。</p>
+          <p class="script-text">逐家攏有家󠇡己的舞台，知識、文化佮勇氣，就是予咱會使破繭出來的力量！</p>
+        </article>
+        <article class="card role-host-b" data-role="host-b" data-step="t10">
+          <div class="card-meta">
+            <span class="badge badge-host-b taigi-inline">主持人 B</span>
+            <span class="turn-num">#10</span>
+          </div>
+          <p class="script-text">真予人感動！這毋但󠇡是一首歌，閣是一段關係夢想、知識佮家󠇡己突破的故事！</p>
+        </article>
+        <article class="card role-host-a" data-role="host-a" data-step="t11">
+          <div class="card-meta">
+            <span class="badge badge-host-a taigi-inline">主持人 A</span>
+            <span class="turn-num">#11</span>
+          </div>
+          <p class="script-text">今󠇡仔載chin多謝LIN MOSEI接受lán ê專訪，mā hō͘ lán koh-khah熟似LIN MOSEI
+            tī舞台後壁、hit段滿󠇡滿󠇡sī故事ê人󠇡生！</p>
+        </article>
+        <article class="card role-host-both" data-role="host-both host-a host-b" data-step="t12">
+          <div class="card-meta">
+            <span class="badge badge-host-both taigi-inline">主持人 A、B</span>
+            <span class="turn-num">#12</span>
+          </div>
+          <p class="script-text">上尾，lán koh chi̍t擺用siōng熱烈ê炮仔聲，歡󠇡迎󠇡世界󠇡頂流巨星——LIN MOSEI！多謝逐家！</p>
+        </article>
+        <article class="card role-mosei" data-role="mosei" data-step="t13">
+          <div class="card-meta">
+            <span class="badge badge-mosei taigi-inline">林󠇡茂生</span>
+            <span class="turn-num">#13</span>
+          </div>
+          <p class="script-text">Thank you！多謝大󠇢家！Ǹg-bāng大󠇢家攏會當揣著屬於家󠇡己的舞台！I love you！</p>
+        </article>
       </div>
     </section>
 
@@ -637,7 +694,7 @@
       let wakeLock = null;
       const releaseWake = async () => {
         if (wakeLock) {
-          try { await wakeLock.release(); } catch (e) {}
+          try { await wakeLock.release(); } catch (e) { }
           wakeLock = null;
         }
         btnWake.classList.remove("active");
@@ -711,4 +768,5 @@
     })();
   </script>
 </body>
+
 </html>
